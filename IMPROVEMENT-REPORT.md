@@ -167,9 +167,9 @@ All are in `out/choices.tsv`. The ones that matter most:
 - Final demand: output less sales to other sectors. It is slightly negative in three sectors (0.12 percent of GDP). These are set to zero.
 - Farming and fishing: the BLS survey does not cover farms or fishing. The Census table then ties them to related industries.
 
-Ruling of the project lead, 22 December 2026: the score is 7. It accepts two points on which the score rests. The public task ratings of Eloundou
-and others count as public raw data, as in earlier improvements (otherwise the score would be 6). The printed adoption rates are assumptions and
-do not lower the score (otherwise 6).
+Ruling of the project lead, 22 December 2026: the score is 7, because assumptions of a study may be taken as printed when its data come from
+public raw files. The printed adoption rates are such assumptions. The score also rests on counting the public task ratings of Eloundou and
+others as public raw data, as the census project did in earlier improvements. Without either point the score would be 6.
 
 Choices of the agent that the score also rests on, stated here so that they can be checked:
 
