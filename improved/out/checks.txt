@@ -1,0 +1,39 @@
+figure reads (step 1):
+Figure 4: sum of 43 baseline bars 11.73 (plan read 11.73), expanded 18.21 (plan read 18.21)
+Figure 8 low: largest gap to the OECD posted file 0.010 points of ten-year gain (Chemicals): PASS
+Figure 8 high: largest gap to the OECD posted file 0.011 points of ten-year gain (Telecom.): PASS
+Figure 8 uneven: largest gap to the OECD posted file 0.013 points of ten-year gain (Publish/AV): PASS
+Figure 4 baseline against posted gain / 0.069: mean absolute gap 0.0027, largest Land trans. -0.0123, Accom. & food +0.0062, Admin/sup. -0.0061
+Figure 4 expanded against posted gain / 0.12: mean absolute gap 0.0041, largest Land trans. -0.0231, Non-met. min -0.0095, Agriculture -0.0095
+shares and first gate (step 2):
+Coke and petroleum buys most from Energy min. (70 percent; Figure 9 note: the vast majority from energy minerals): PASS
+output over GDP, sum: 1.804; final demand negative in: Fishing -0.02%, Energy min. -0.01%, Basic metals -0.09% of GDP
+gate, value-added-weighted baseline exposure of the Figure 4 bars: 0.3440 (window 0.334 to 0.362; unweighted 0.273): PASS
+   first-order parts, ten-year gain over 10: direct 0.141, multiplier 0.096, sum 0.237
+gate, value-added-weighted expanded exposure of the Figure 4 bars: 0.5203 (window 0.496 to 0.537; unweighted 0.424): PASS
+   first-order parts, ten-year gain over 10: direct 0.371, multiplier 0.254, sum 0.624
+exposure checks (step 3), computed from public data against the Figure 4 bars:
+variant kept: OEWS May 2021, tasks with no type in; mean absolute gap over 43 sectors 0.0013 (baseline), 0.0021 (expanded): PASS (0.03 or less)
+all 8 variants: mean absolute gap 0.0017 to 0.0148; correlation of the kept one 1.000 (baseline), 1.000 (expanded)
+largest gaps (expanded, ours less Figure 4): Fishing +0.027; Water trans. +0.008; Manuf./rep. +0.005; Publish/AV -0.005
+VA-weighted exposure: baseline 0.344 (Figure 4 0.344), expanded 0.520 (Figure 4 0.520)
+employment in occupations with a label: 0.930; the rest is left out of the industry means
+Table 2 (step 4), printed 0.24 and 0.62:
+tier 2 (default), scenario 1, computed from public data, compound: total 0.2348 (printed 0.24, -2.2%), direct 0.139, multiplier 0.095, Baumol +0.0002 (printed 0.14/0.09/0.00); labour productivity 0.352; within 4 percent PASS, equal digits no
+tier 2 (default), scenario 1, computed from public data, divided by 10: total 0.2373 (printed 0.24, -1.1%), direct 0.141, multiplier 0.096, Baumol +0.0002 (printed 0.14/0.09/0.00); labour productivity 0.356; within 4 percent PASS, equal digits yes
+tier 2 (default), scenario 2, computed from public data, compound: total 0.6079 (printed 0.62, -2.0%), direct 0.360, multiplier 0.247, Baumol +0.0011 (printed 0.37/0.25/0.00); labour productivity 0.912; within 4 percent PASS, equal digits no
+tier 2 (default), scenario 2, computed from public data, divided by 10: total 0.6248 (printed 0.62, +0.8%), direct 0.370, multiplier 0.254, Baumol +0.0011 (printed 0.37/0.25/0.00); labour productivity 0.937; within 4 percent PASS, equal digits yes
+tier 1, scenario 1, as printed, Figure 4, compound: total 0.2350 (printed 0.24, -2.1%), direct 0.140, multiplier 0.095, Baumol +0.0002 (printed 0.14/0.09/0.00); labour productivity 0.352; within 4 percent PASS, equal digits no
+tier 1, scenario 1, as printed, Figure 4, divided by 10: total 0.2375 (printed 0.24, -1.1%), direct 0.141, multiplier 0.096, Baumol +0.0002 (printed 0.14/0.09/0.00); labour productivity 0.356; within 4 percent PASS, equal digits yes
+tier 1, scenario 2, as printed, Figure 4, compound: total 0.6084 (printed 0.62, -1.9%), direct 0.360, multiplier 0.247, Baumol +0.0011 (printed 0.37/0.25/0.00); labour productivity 0.913; within 4 percent PASS, equal digits no
+tier 1, scenario 2, as printed, Figure 4, divided by 10: total 0.6253 (printed 0.62, +0.9%), direct 0.370, multiplier 0.254, Baumol +0.0011 (printed 0.37/0.25/0.00); labour productivity 0.938; within 4 percent PASS, equal digits no
+tier 1, posted, scenario 1, OECD posted file, compound: total 0.2334 (printed 0.24, -2.7%), direct 0.139, multiplier 0.095, Baumol +0.0002 (printed 0.14/0.09/0.00); labour productivity 0.350; within 4 percent PASS, equal digits no
+tier 1, posted, scenario 1, OECD posted file, divided by 10: total 0.2359 (printed 0.24, -1.7%), direct 0.140, multiplier 0.096, Baumol +0.0002 (printed 0.14/0.09/0.00); labour productivity 0.354; within 4 percent PASS, equal digits yes
+tier 1, posted, scenario 2, OECD posted file, compound: total 0.6050 (printed 0.62, -2.4%), direct 0.358, multiplier 0.246, Baumol +0.0010 (printed 0.37/0.25/0.00); labour productivity 0.908; within 4 percent PASS, equal digits no
+tier 1, posted, scenario 2, OECD posted file, divided by 10: total 0.6218 (printed 0.62, +0.3%), direct 0.368, multiplier 0.252, Baumol +0.0011 (printed 0.37/0.25/0.00); labour productivity 0.933; within 4 percent PASS, equal digits yes
+scenario 3, scenario 3, as printed, Figure 8 triangles, compound: total 0.5238 (printed 0.53, -1.2%), direct 0.370, multiplier 0.231, Baumol -0.0771 (printed 0.38/0.24/-0.08); labour productivity 0.786; within 4 percent PASS, equal digits no
+scenario 3, scenario 3, as printed, Figure 8 triangles, divided by 10: total 0.5363 (printed 0.53, +1.2%), direct 0.379, multiplier 0.236, Baumol -0.0789 (printed 0.38/0.24/-0.08); labour productivity 0.804; within 4 percent PASS, equal digits no
+scenario 3, scenario 3, OECD posted file, compound: total 0.5231 (printed 0.53, -1.3%), direct 0.370, multiplier 0.230, Baumol -0.0771 (printed 0.38/0.24/-0.08); labour productivity 0.785; within 4 percent PASS, equal digits no
+scenario 3, scenario 3, OECD posted file, divided by 10: total 0.5355 (printed 0.53, +1.0%), direct 0.379, multiplier 0.236, Baumol -0.0789 (printed 0.38/0.24/-0.08); labour productivity 0.803; within 4 percent PASS, equal digits no
+scenario 3 gains, value-added-weighted mean: triangles 0.0616, scenario 2 bars of Figure 8 0.0622 (the paper keeps the two equal, footnote 56)
+variants with both values within 4 percent: 42 of 46; by annualisation: {'compound': 19, 'divided by 10': 23}

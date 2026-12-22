@@ -1,0 +1,47 @@
+variant,annualisation,scenario1,scenario2,both_within_4_percent,both_equal_digits
+default: tier 2,compound,0.23479,0.60788,True,False
+default: tier 2,divided by 10,0.23728,0.62478,True,True
+"tier 2, negative final shares kept",compound,0.23484,0.60801,True,False
+"tier 2, negative final shares kept",divided by 10,0.23734,0.62492,True,True
+"tier 2, productivity on the factor only (footnote 47)",compound,0.23424,0.60433,True,False
+"tier 2, productivity on the factor only (footnote 47)",divided by 10,0.23672,0.62103,True,True
+"tier 2, elasticity across inputs 0.001 (footnote 50)",compound,0.23479,0.60788,True,False
+"tier 2, elasticity across inputs 0.001 (footnote 50)",divided by 10,0.23728,0.62478,True,True
+"tier 2, exponential shock",compound,0.23660,0.62009,True,True
+"tier 2, exponential shock",divided by 10,0.23914,0.63768,True,False
+"tier 1, Figure 4",compound,0.23496,0.60838,True,False
+"tier 1, Figure 4",divided by 10,0.23746,0.62531,True,False
+"tier 1, OECD posted file",compound,0.23343,0.60501,True,False
+"tier 1, OECD posted file",divided by 10,0.23590,0.62175,True,True
+"public data: OEWS 2019, untyped tasks in, combined codes left out",compound,0.23228,0.59339,False,False
+"public data: OEWS 2019, untyped tasks in, combined codes left out",divided by 10,0.23472,0.60949,True,False
+"public data: OEWS 2019, untyped tasks in, combined codes filled",compound,0.22976,0.58751,False,False
+"public data: OEWS 2019, untyped tasks in, combined codes filled",divided by 10,0.23215,0.60329,True,False
+"public data: OEWS 2019, untyped tasks out, combined codes left out",compound,0.23154,0.59189,False,False
+"public data: OEWS 2019, untyped tasks out, combined codes left out",divided by 10,0.23397,0.60791,True,False
+"public data: OEWS 2019, untyped tasks out, combined codes filled",compound,0.22913,0.58632,False,False
+"public data: OEWS 2019, untyped tasks out, combined codes filled",divided by 10,0.23151,0.60204,True,False
+"public data: OEWS 2021, untyped tasks in, combined codes left out",compound,0.23479,0.60788,True,False
+"public data: OEWS 2021, untyped tasks in, combined codes left out",divided by 10,0.23728,0.62478,True,True
+"public data: OEWS 2021, untyped tasks in, combined codes filled",compound,0.23197,0.60096,True,False
+"public data: OEWS 2021, untyped tasks in, combined codes filled",divided by 10,0.23441,0.61747,True,False
+"public data: OEWS 2021, untyped tasks out, combined codes left out",compound,0.23453,0.60206,True,False
+"public data: OEWS 2021, untyped tasks out, combined codes left out",divided by 10,0.23702,0.61863,True,True
+"public data: OEWS 2021, untyped tasks out, combined codes filled",compound,0.23164,0.59521,True,False
+"public data: OEWS 2021, untyped tasks out, combined codes filled",divided by 10,0.23407,0.61141,True,False
+"public data: OEWS 2022, untyped tasks in, combined codes left out",compound,0.23496,0.60946,True,False
+"public data: OEWS 2022, untyped tasks in, combined codes left out",divided by 10,0.23746,0.62644,True,False
+"public data: OEWS 2022, untyped tasks in, combined codes filled",compound,0.23201,0.60217,True,False
+"public data: OEWS 2022, untyped tasks in, combined codes filled",divided by 10,0.23445,0.61875,True,False
+"public data: OEWS 2022, untyped tasks out, combined codes left out",compound,0.23469,0.60334,True,False
+"public data: OEWS 2022, untyped tasks out, combined codes left out",divided by 10,0.23718,0.61999,True,True
+"public data: OEWS 2022, untyped tasks out, combined codes filled",compound,0.23166,0.59613,True,False
+"public data: OEWS 2022, untyped tasks out, combined codes filled",divided by 10,0.23409,0.61238,True,False
+"public data: OEWS 2023, untyped tasks in, combined codes left out",compound,0.23489,0.60976,True,False
+"public data: OEWS 2023, untyped tasks in, combined codes left out",divided by 10,0.23739,0.62677,True,False
+"public data: OEWS 2023, untyped tasks in, combined codes filled",compound,0.23187,0.60230,True,False
+"public data: OEWS 2023, untyped tasks in, combined codes filled",divided by 10,0.23431,0.61889,True,False
+"public data: OEWS 2023, untyped tasks out, combined codes left out",compound,0.23460,0.60330,True,False
+"public data: OEWS 2023, untyped tasks out, combined codes left out",divided by 10,0.23709,0.61995,True,True
+"public data: OEWS 2023, untyped tasks out, combined codes filled",compound,0.23150,0.59591,True,False
+"public data: OEWS 2023, untyped tasks out, combined codes filled",divided by 10,0.23393,0.61214,True,False

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pdf
+*.zip
+# inputs: only the list of sources and our sector map are kept
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+!improved/inputs/sector_map.tsv
+# the bars read off the authors' figures (made by step 1, not kept)
+improved/out/fig4.csv
+improved/out/fig8.csv

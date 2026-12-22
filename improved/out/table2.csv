@@ -1,0 +1,17 @@
+tier,scenario,exposures,annualisation,ten_year_gain,direct,multiplier,baumol,total,labour_productivity,printed_total,gap_percent,within_4_percent,equal_digits,printed_parts
+tier 2 (default),1,computed from public data,compound,0.02373,0.13940,0.09522,0.00017,0.23479,0.35218,0.24000,-2.17228,True,False,0.14/0.09/0.00
+tier 2 (default),1,computed from public data,divided by 10,0.02373,0.14088,0.09623,0.00017,0.23728,0.35592,0.24000,-1.13219,True,True,0.14/0.09/0.00
+tier 2 (default),2,computed from public data,compound,0.06248,0.36003,0.24676,0.00109,0.60788,0.91181,0.62000,-1.95541,True,False,0.37/0.25/0.00
+tier 2 (default),2,computed from public data,divided by 10,0.06248,0.37003,0.25362,0.00112,0.62478,0.93717,0.62000,0.77049,True,True,0.37/0.25/0.00
+tier 1,1,"as printed, Figure 4",compound,0.02375,0.13953,0.09527,0.00016,0.23496,0.35245,0.24000,-2.09833,True,False,0.14/0.09/0.00
+tier 1,1,"as printed, Figure 4",divided by 10,0.02375,0.14101,0.09629,0.00016,0.23746,0.35620,0.24000,-1.05666,True,True,0.14/0.09/0.00
+tier 1,2,"as printed, Figure 4",compound,0.06253,0.36041,0.24690,0.00106,0.60838,0.91256,0.62000,-1.87477,True,False,0.37/0.25/0.00
+tier 1,2,"as printed, Figure 4",divided by 10,0.06253,0.37044,0.25377,0.00109,0.62531,0.93796,0.62000,0.85565,True,False,0.37/0.25/0.00
+"tier 1, posted",1,OECD posted file,compound,0.02359,0.13864,0.09464,0.00016,0.23343,0.35015,0.24000,-2.73727,True,False,0.14/0.09/0.00
+"tier 1, posted",1,OECD posted file,divided by 10,0.02359,0.14010,0.09564,0.00016,0.23590,0.35385,0.24000,-1.70920,True,True,0.14/0.09/0.00
+"tier 1, posted",2,OECD posted file,compound,0.06218,0.35837,0.24560,0.00104,0.60501,0.90752,0.62000,-2.41732,True,False,0.37/0.25/0.00
+"tier 1, posted",2,OECD posted file,divided by 10,0.06218,0.36828,0.25240,0.00107,0.62175,0.93263,0.62000,0.28275,True,True,0.37/0.25/0.00
+scenario 3,3,"as printed, Figure 8 triangles",compound,0.05363,0.37019,0.23067,-0.07708,0.52378,0.78567,0.53000,-1.17338,True,False,0.38/0.24/-0.08
+scenario 3,3,"as printed, Figure 8 triangles",divided by 10,0.05363,0.37904,0.23618,-0.07892,0.53630,0.80445,0.53000,1.18881,True,False,0.38/0.24/-0.08
+scenario 3,3,OECD posted file,compound,0.05355,0.36976,0.23036,-0.07705,0.52306,0.78459,0.53000,-1.30894,True,False,0.38/0.24/-0.08
+scenario 3,3,OECD posted file,divided by 10,0.05355,0.37858,0.23586,-0.07889,0.53555,0.80332,0.53000,1.04674,True,False,0.38/0.24/-0.08

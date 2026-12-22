@@ -1,0 +1,4 @@
+frozen 2026-12-22 04:48:31
+247cc8cef014df0ba37a6abafe870e104fad8c41ab63a3a2772538e54a935adb  out/choices.tsv
+Known before the freeze: the hand arithmetic 0.236 and 0.620 a year (division by 10), from the value-added-weighted posted exposures of the G7 work (0.342 and 0.517).
+On 22 December 2026, when the repository was prepared, four cells of out/choices.tsv were reworded (wording only: two notes on who set a rule, one note on a ruling, one quoted phrase). No choice changed. The hash above is that of the reworded file; the hash at the freeze was 133712ce24c68cd6e4f5d4f92a96c0285c76f2205229e0f77720b9e903582962.

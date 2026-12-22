@@ -1,0 +1,19 @@
+1. Scenarios 1 and 2, exposures from public data (printed 0.24 and 0.62)
+full model: compound 0.2348 and 0.6079; divided by 10 0.2373 and 0.6248
+no model, gains weighted by value-added shares: compound 0.2347 and 0.6069; divided by 10 0.2372 and 0.6238
+model with one input mix for every sector: compound 0.2350 and 0.6088; divided by 10 0.2375 and 0.6258
+no weights, plain mean of the 43 gains: compound 0.1870 and 0.4981; divided by 10 0.1886 and 0.5094
+2. BLS year (tasks with no type kept, occupations with no rating left out)
+May 2019: mean gap to Figure 4 0.0135; compound 0.232 and 0.593; divided by 10 0.235 and 0.609
+May 2021: mean gap to Figure 4 0.0017; compound 0.235 and 0.608; divided by 10 0.237 and 0.625
+May 2022: mean gap to Figure 4 0.0056; compound 0.235 and 0.609; divided by 10 0.237 and 0.626
+May 2023: mean gap to Figure 4 0.0082; compound 0.235 and 0.610; divided by 10 0.237 and 0.627
+3. Scenario 4 of Table 3 (printed: direct 0.55, multiplier 0.37, Baumol -0.30, total 0.61)
+expanded exposure, four sectors, compound: direct 0.527, multiplier 0.354, Baumol -0.266, total 0.616
+expanded exposure, four sectors, divided by 10: direct 0.542, multiplier 0.364, Baumol -0.274, total 0.633
+expanded exposure, three sectors, compound: direct 0.393, multiplier 0.275, Baumol -0.182, total 0.487
+expanded exposure, three sectors, divided by 10: direct 0.402, multiplier 0.281, Baumol -0.186, total 0.497
+baseline exposure, four sectors, compound: direct 0.348, multiplier 0.234, Baumol -0.129, total 0.453
+baseline exposure, four sectors, divided by 10: direct 0.355, multiplier 0.239, Baumol -0.132, total 0.462
+baseline exposure, three sectors, compound: direct 0.261, multiplier 0.183, Baumol -0.093, total 0.351
+baseline exposure, three sectors, divided by 10: direct 0.265, multiplier 0.186, Baumol -0.094, total 0.356

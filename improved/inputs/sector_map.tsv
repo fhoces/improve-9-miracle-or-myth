@@ -1,0 +1,44 @@
+label	oecd_codes
+Agriculture	A01 A02
+Fishing	A03
+Energy min.	B05 B06
+Non-energ. min	B07 B08
+Mining sup.	B09
+Food & tob.	C10T12
+Textiles	C13T15
+Wood prod.	C16
+Paper/print.	C17_18
+Coke/petrol.	C19
+Chemicals	C20
+Pharma.	C21
+Rubber/plast.	C22
+Non-met. min	C23
+Basic metals	C24A C24B
+Fab. metals	C25
+Comp./elec.	C26
+Elec. equip.	C27
+Machinery	C28
+Motor veh.	C29
+Other trans.	C301 C302T309
+Manuf./rep.	C31T33
+Utilities	D
+Water/waste	E
+Construct.	F
+Whole/retail	G
+Land trans.	H49
+Water trans.	H50
+Air trans.	H51
+Warehouse	H52
+Postal	H53
+Accom. & food	I
+Publish/AV	J58T60
+Telecom.	J61
+IT/info serv.	J62_63
+Finance/ins.	K
+Real estate	L
+Prof./tech.	M
+Admin/sup.	N
+Education	P
+Health/soc.	Q
+Arts/rec.	R
+Other serv.	S

@@ -1,0 +1,1 @@
+43 sectors, two measures, second computation: largest gap 0.0000005: PASS
